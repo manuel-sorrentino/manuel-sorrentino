@@ -12,11 +12,13 @@ Economics graduate (UNINETTUNO, Financial Management track), based in Rome. I wo
 | Project | What it is |
 |---|---|
 | [Italian power & gas prices 2021–2025](https://github.com/manuel-sorrentino/italian-power-gas-prices-sql-powerbi) | 350,000 hourly GME prices (PUN, zones, PSV): Python ETL, SQL star schema, 10 SQL analyses and a 3-page Power BI dashboard |
+| [Interactive energy prices dashboard](https://manuel-sorrentino.github.io/manuel-sorrentino-portfolio/dashboard-prezzi-energia.html) | Live web dashboard of Italian power and gas prices, monthly from January 2021: PUN vs gas cost, zones and hourly profile (Italian) |
 | [Value at Risk in Italian gas and power markets](https://manuel-sorrentino.github.io/manuel-sorrentino-portfolio/value-at-risk.html) | Bachelor's thesis: parametric, historical and Monte Carlo VaR on PUN, PSV and TTF across the 2021–22 energy crisis, with backtesting |
 | [Interactive VaR lab](https://manuel-sorrentino.github.io/manuel-sorrentino-portfolio/laboratorio-var.html) | A small in-browser example of historical-simulation VaR (Italian) |
 
 ### Writing
 
+- Monthly LinkedIn newsletter [*Luce e gas – il mese in numeri*](https://www.linkedin.com/newsletters/7536450955081551872/): Italian power and gas prices every month, from official GME data
 - Forthcoming note on RivistaEnergia.it on how the calibration window changes risk estimates
 
 ### Find me
