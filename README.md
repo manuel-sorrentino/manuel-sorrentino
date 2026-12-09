@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hi, I'm Manuel Sorrentino 👋
 
-<!--
-**manuel-sorrentino/manuel-sorrentino** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Economics graduate (UNINETTUNO, Financial Management track), based in Rome. I work on **energy markets, risk and data**: price analysis, risk modelling and dashboards that turn market data into decisions.
 
-Here are some ideas to get you started:
+- 🎓 MSc student in Business Management & Digital Technologies (LM-77), UNINETTUNO
+- ⚡ Interests: Italian and European power & gas markets, Value at Risk, market data analytics
+- 🛠️ Tools: SQL · Power BI (DAX) · Python (pandas) · Excel
+- 🌍 Italian (native) · English (C1)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured work
+
+| Project | What it is |
+|---|---|
+| [Italian power & gas prices 2021–2025](https://github.com/manuel-sorrentino/italian-power-gas-prices-sql-powerbi) | 350,000 hourly GME prices (PUN, zones, PSV): Python ETL, SQL star schema, 10 SQL analyses and a 3-page Power BI dashboard |
+| [Value at Risk in Italian gas and power markets](https://manuel-sorrentino.github.io/manuel-sorrentino-portfolio/value-at-risk.html) | Bachelor's thesis: parametric, historical and Monte Carlo VaR on PUN, PSV and TTF across the 2021–22 energy crisis, with backtesting |
+| [Interactive VaR lab](https://manuel-sorrentino.github.io/manuel-sorrentino-portfolio/laboratorio-var.html) | A small in-browser example of historical-simulation VaR (Italian) |
+
+### Writing
+
+- Forthcoming note on RivistaEnergia.it on how the calibration window changes risk estimates
+
+### Find me
+
+[Portfolio](https://manuel-sorrentino.github.io/manuel-sorrentino-portfolio/) · [LinkedIn](https://www.linkedin.com/in/manuelsorrentino/) · [ORCID](https://orcid.org/0009-0000-1854-9913)
