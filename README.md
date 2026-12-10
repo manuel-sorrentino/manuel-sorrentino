@@ -18,7 +18,7 @@ Economics graduate (UNINETTUNO, Financial Management track), based in Rome. I wo
 
 ### Writing
 
-- Working paper: [*Value at Risk under Regime Change: Evidence from Italian Power and Gas Markets during the 2021–2022 Energy Crisis*](https://doi.org/10.5281/zenodo.25045081) (Zenodo, 2026, DOI 10.5281/zenodo.25045081)
+- Working paper: [*Value at Risk under Regime Change: Evidence from Italian Power and Gas Markets during the 2021–2022 Energy Crisis*](https://doi.org/10.5281/zenodo.25045080) (Zenodo, 2026, version 2 with GARCH and a 2023–2026 sample, DOI 10.5281/zenodo.25045080)
 - Monthly LinkedIn newsletter [*Luce e gas – il mese in numeri*](https://www.linkedin.com/newsletters/7536450955081551872/): Italian power and gas prices every month, from official GME data
 - Forthcoming note on RivistaEnergia.it on how the calibration window changes risk estimates
 
