@@ -16,6 +16,8 @@ Economics graduate (UNINETTUNO, Financial Management track), based in Rome. I wo
 | [Value at Risk in Italian gas and power markets](https://manuel-sorrentino.github.io/manuel-sorrentino-portfolio/value-at-risk.html) | Bachelor's thesis: parametric, historical and Monte Carlo VaR on PUN, PSV and TTF across the 2021–22 energy crisis, with backtesting |
 | [Interactive VaR lab](https://manuel-sorrentino.github.io/manuel-sorrentino-portfolio/laboratorio-var.html) | A small in-browser example of historical-simulation VaR (Italian) |
 
+| [Residential rent and vacancy simulator](https://manuel-sorrentino.github.io/manuel-sorrentino-portfolio/simulatore-sfitto.html) | Interactive comparison of two rental scenarios with a break-even vacancy threshold, Excel workbook and [Python notebook](https://www.kaggle.com/code/manuelsorrentino/residential-room-rent-and-vacancy-analysis) |
+
 ### Writing
 
 - Working paper: [*Value at Risk under Regime Change: Evidence from Italian Power and Gas Markets during the 2021–2022 Energy Crisis*](https://doi.org/10.5281/zenodo.25045080) (Zenodo, 2026, version 2 with GARCH and a 2023–2026 sample, DOI 10.5281/zenodo.25045080)
