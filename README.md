@@ -12,10 +12,12 @@ Economics graduate (UNINETTUNO, Financial Management track), based in Rome. I wo
 | Project | What it is |
 |---|---|
 | [Italian power & gas prices 2021–2025](https://github.com/manuel-sorrentino/italian-power-gas-prices-sql-powerbi) | 350,000 hourly GME prices (PUN, zones, PSV): Python ETL, SQL star schema, 10 SQL analyses and a 3-page Power BI dashboard |
-| [Interactive energy prices dashboard](https://manuelsorrentino.com/dashboard-prezzi-energia.html) | Live web dashboard of Italian power and gas prices, monthly from January 2021: PUN vs gas cost, zones and hourly profile (Italian) |
+| [Interactive energy prices dashboard](https://manuelsorrentino.com/italian-power-gas-prices-dashboard.html) | Live web dashboard of Italian power and gas prices, monthly from January 2021: PUN vs gas cost, zones, hourly profile and daily VaR |
 | [Value at Risk in Italian gas and power markets](https://manuelsorrentino.com/value-at-risk.html) | Bachelor's thesis: parametric, historical and Monte Carlo VaR on PUN, PSV and TTF across the 2021–22 energy crisis, with backtesting |
 | [Interactive VaR lab](https://manuelsorrentino.com/laboratorio-var.html) | A small in-browser example of historical-simulation VaR (Italian) |
-| [Rome rental calculator: short-term vs long-term](https://manuelsorrentino.com/calcolatore-affitti-roma.html) | Free online tool: net yield, 10-year IRR and maximum price, with OMI price and rent presets for 211 Rome zones (Italian) |
+| [Rome rental yield map](https://manuelsorrentino.com/rendimenti-affitti-roma.html) | Interactive map of gross rental yields in every OMI zone of Rome, H1 2026 (Italian) |
+| [Rome rental calculator: short-term vs long-term](https://manuelsorrentino.com/rental-calculator-rome.html) | Free online tool: net yield, 10-year IRR and maximum price, with OMI presets for 211 Rome zones ([Italian version](https://manuelsorrentino.com/calcolatore-affitti-roma.html)) |
+| [Mortgage vs cash](https://manuelsorrentino.com/mutuo-o-contanti.html) · [Short-term rental tax](https://manuelsorrentino.com/cedolare-secca-affitti-brevi.html) | Two more free calculators for Italian property owners (Italian) |
 | [Rome apartment valuation (DCF)](https://manuelsorrentino.com/valutazione-immobile-roma.html) | Case study of a flat in San Giovanni: short-term vs long-term rental, scenarios and a downloadable Excel model (Italian) |
 | [Rome real estate prices by OMI zone, 2026 H1](https://www.kaggle.com/datasets/manuelsorrentino/rome-real-estate-prices-by-omi-zone-2026-h1) | Open dataset on Kaggle: sale and rent quotations and gross yields for every OMI zone of Rome, with zone polygons |
 | [Residential rent and vacancy simulator](https://manuelsorrentino.com/simulatore-sfitto.html) | Interactive comparison of two rental scenarios with a break-even vacancy threshold, Excel workbook and [Python notebook](https://www.kaggle.com/code/manuelsorrentino/residential-room-rent-and-vacancy-analysis) |
@@ -28,4 +30,4 @@ Economics graduate (UNINETTUNO, Financial Management track), based in Rome. I wo
 
 ### Find me
 
-[Website](https://manuelsorrentino.com/) · [LinkedIn](https://www.linkedin.com/in/manuelsorrentino/) · [ORCID](https://orcid.org/0009-0000-1854-9913) · [Kaggle](https://www.kaggle.com/manuelsorrentino)
+[Website](https://manuelsorrentino.com/) · [LinkedIn](https://www.linkedin.com/in/manuelsorrentino/) · [ORCID](https://orcid.org/0009-0000-1854-9913) · [Kaggle](https://www.kaggle.com/manuelsorrentino) · [CV (PDF)](https://manuelsorrentino.com/files/CV_Manuel_Sorrentino_EN.pdf)
