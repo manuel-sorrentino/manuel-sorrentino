@@ -4,7 +4,7 @@ Economics graduate (UNINETTUNO, Financial Management track), based in Rome. I wo
 
 - 🎓 MSc student in Business Management & Digital Technologies (LM-77), UNINETTUNO
 - ⚡ Interests: Italian and European power & gas markets, Value at Risk, Rome residential real estate, market data analytics
-- 🛠️ Tools: SQL · Power BI (DAX) · Python (pandas) · Excel
+- 🛠️ Tools: Excel · Power Query · Power BI (DAX) · SQL
 - 🌍 Italian (native) · English (C1)
 
 ### Featured work
