@@ -34,4 +34,4 @@ Economics graduate (UNINETTUNO, Financial Management track), based in Rome. I wo
 
 ### Find me
 
-[Website](https://manuelsorrentino.com/) · [LinkedIn](https://www.linkedin.com/in/manuelsorrentino/) · [Substack](https://manuelsorrentinoroma.substack.com) · [ORCID](https://orcid.org/0009-0000-1854-9913) · [Kaggle](https://www.kaggle.com/manuelsorrentino) · [CV (PDF)](https://manuelsorrentino.com/files/CV_Manuel_Sorrentino_EN.pdf)
+[Website](https://manuelsorrentino.com/) · [LinkedIn](https://www.linkedin.com/in/manuelsorrentino/) · [Substack](https://manuelsorrentinoroma.substack.com) · [ORCID](https://orcid.org/0009-0000-1854-9913) · [Google Scholar](https://scholar.google.com/citations?user=wnp4_I0AAAAJ) · [Kaggle](https://www.kaggle.com/manuelsorrentino) · [CV (PDF)](https://manuelsorrentino.com/files/CV_Manuel_Sorrentino_EN.pdf)
