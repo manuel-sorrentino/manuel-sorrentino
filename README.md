@@ -7,6 +7,10 @@ Economics graduate (UNINETTUNO, Financial Management track), based in Rome. I wo
 - 🛠️ Tools: Excel · Power Query · Power BI (DAX) · SQL
 - 🌍 Italian (native) · English (C1)
 
+### My project: Costalva
+
+[**Costalva**](https://costalva.com) is an AI agent that explains bills, contracts and insurance policies in plain Italian, for households and small businesses. It tells you whether you are paying too much, and the last day to get out. Free, no sign-up ([code](https://github.com/manuel-sorrentino/costalva)).
+
 ### Featured work: real estate
 
 | Project | What it is |
@@ -34,4 +38,4 @@ Economics graduate (UNINETTUNO, Financial Management track), based in Rome. I wo
 
 ### Find me
 
-[Website](https://manuelsorrentino.com/) · [LinkedIn](https://www.linkedin.com/in/manuelsorrentino/) · [Substack](https://manuelsorrentinoroma.substack.com) · [ORCID](https://orcid.org/0009-0000-1854-9913) · [Google Scholar](https://scholar.google.com/citations?user=wnp4_I0AAAAJ) · [Kaggle](https://www.kaggle.com/manuelsorrentino) · [CV (PDF)](https://manuelsorrentino.com/files/CV_Manuel_Sorrentino_EN.pdf)
+[Website](https://manuelsorrentino.com/) · [Costalva](https://costalva.com) · [LinkedIn](https://www.linkedin.com/in/manuelsorrentino/) · [Substack](https://manuelsorrentinoroma.substack.com) · [ORCID](https://orcid.org/0009-0000-1854-9913) · [Google Scholar](https://scholar.google.com/citations?user=wnp4_I0AAAAJ) · [Kaggle](https://www.kaggle.com/manuelsorrentino) · [CV (PDF)](https://manuelsorrentino.com/files/CV_Manuel_Sorrentino_EN.pdf)
